@@ -1,0 +1,142 @@
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.controls {
+  margin-bottom: 1rem;
+}
+
+.controls input[type="text"] {
+  width: 60%;
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.controls button {
+  padding: 0.75rem 1.25rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-left: 0.5rem;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.task-item:hover {
+  background-color: #eee;
+}
+
+.task-item.completed {
+  background-color: #e8f5e9;
+}
+
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.task-text {
+  flex-grow: 1;
+  margin-left: 0.75rem;
+  font-size: 1.05rem;
+}
+
+.edit-form {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.edit-form input[type="text"] {
+  padding: 0.5rem;
+  border: 2px solid #4CAF50;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.btn-small {
+  padding: 0.35rem 0.75rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-save {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: #9e9e9e;
+  color: white;
+}
+
+.btn-icon {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ddd;
+}
+
+.btn-icon:hover {
+  background-color: #ccc;
+}
+
+.btn-icon.completed {
+  background-color: #4CAF50;
+}
+
+.btn-icon.edit:hover {
+  background-color: #9e9e9e;
+}
+
+.btn-icon.remove:hover {
+  background-color: #f44336;
+  color: white;
+}
+
+.empty-state {
+  text-align: center;
+  color: #666;
+  padding: 1rem;
+}
